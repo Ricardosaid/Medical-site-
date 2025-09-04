@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Wellness & Care",
-  description: "A clean, static, one-page site inspired by a Wix wellness template.",
+  title: "Dra. Ytandehui - Oncología y Cirugía",
+  description: "Sitio web oficial de la Dra. Ytandehui, especialista en oncología y cirugía. Ofrecemos tratamientos avanzados y atención personalizada para pacientes con cáncer.",
 };
 
 export default function RootLayout({ children }) {
@@ -8,7 +8,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/images/logo1.jpeg" />
       </head>
       <body>{children}</body>
     </html>

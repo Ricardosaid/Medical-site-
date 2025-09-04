@@ -18,14 +18,15 @@ export default function Page(){
       {/* HOME */}
       <section id="home" className="section">
         <div className="image-wrap">
-          <img src="/images/woman.svg" alt="Wellness hero" />
+          <img src="/images/Nay1.jpg" alt="Wellness hero" />
         </div>
         <div className="content">
           <div className="content-inner">
-            <div className="kicker">Oncologia Quirurgica</div>
-            <h1 className="h1">Dra. Nallely Ytandehui</h1>
+            <div className="kicker">Oncología Quirúrgica</div>
+            <h1 className="text">Dra. Nallely Ytandehui</h1>
             <p className="p">
-              Los roedores son mamíferos que pertenecen al orden Rodentia, el cual es el más grande de todos los órdenes de mamíferos, con más de 2,000 especies diferentes. Se caracterizan por tener incisivos afilados y en constante crecimiento, que utilizan para roer y masticar una variedad de materiales.
+              ¡Hola! Soy la Dra. Nallely Ytandehui Martínez Santiago Cirujana Oncóloga certificada por el Consejo Nacional Mexicano de Oncología. El objetivo de mi especialidad es diagnosticar, tratar y dar seguimiento personalizado a pacientes con el cáncer. A través de procedimientos quirúrgicos de alta precisión, con técnicas de mínima invasión y con tecnología avanzada, logrando menor dolor, menos sangrado y una recuperación más rápida.
+              Mi entrenamiento en cirugía Robótica ofrece un tratamiento de vanguardia, sin dejar de lado la seguridad oncológica.
             </p>
             <div>
               <a className="btn" href="#services">Servicios Medicos</a>
@@ -38,14 +39,22 @@ export default function Page(){
       {/* BACKGROUND */}
       <section id="background" className="section">
         <div className="image-wrap">
-          <img src="/images/woman2.svg" alt="Background" />
+          <img src="/images/Nay4.jpeg" alt="Background" />
         </div>
         <div className="content">
           <div className="content-inner">
             <div className="kicker">Experiencia</div>
-            <h2 className="h1">Cirugia Oncologica INCAN</h2>
+            <h2 className="h1">Fellowship en China Medical University Hospital Taiwan</h2>
             <p className="p">
-              La sufri macizo pero logre salir adelante, me gusta ayudar a las personas y que mejor que hacerlo a traves de la medicina.
+              Cirugía robótica colorrectal Da Vinci, cirugía rectal mínimamente invasiva laparoscópica, mucrocirugía endoscópica transanal y enfermedades rectales generales en la cirugía colorrectal.
+            </p>
+            <h2 className="h1">Cirugía Oncológica en Instituto Nacional de Cancerología</h2>
+            <p className="p">
+              Cirugía Oncológica de mama, gastrointestinal, cabeza y cuello, ginecológica, urológica y sarcomas.
+            </p>
+            <h2 className="h1">Cirugía General en Hospital General del Sur de Puebla "Dr. Eduardo Vázquez Navarro"</h2>
+            <p className="p">
+              Cirugía de mínima invasión, laparoscopía avanzada, cirugía de urgencias y trauma.
             </p>
           </div>
         </div>
@@ -54,17 +63,38 @@ export default function Page(){
       {/* SERVICES */}
       <section id="services" className="section">
         <div className="image-wrap">
-          <img src="/images/cancer.svg" alt="Services" />
+          <img src="/images/Nay3.jpeg" alt="Services" />
         </div>
-        <div className="content">
-          <div className="content-inner">
+        <div className="services-grid">
+          <div className="service-frame">
             <div className="kicker">Servicios Medicos</div>
-            <h2 className="h1">Cancer de tiroides</h2>
-            <p className="p">
-              • Te curo de la tiroides<br/>
-              • Te curo del reflujo<br/>
-              • Te curo de la hernia hiatal<br/>
-            </p>
+            <h2 className="h1">Cáncer de tiroides</h2>
+            <p className="p">• Te curo de la tiroides</p>
+          </div>
+          <div className="service-frame">
+            <div className="kicker">Servicios Medicos</div>
+            <h2 className="h1">Reflujo</h2>
+            <p className="p">• Te curo del reflujo</p>
+          </div>
+          <div className="service-frame">
+            <div className="kicker">Servicios Medicos</div>
+            <h2 className="h1">Hernia hiatal</h2>
+            <p className="p">• Te curo de la hernia hiatal</p>
+          </div>
+          <div className="service-frame">
+            <div className="kicker">Servicios Medicos</div>
+            <h2 className="h1">Cirugía de mama</h2>
+            <p className="p">• Cirugía oncológica de mama</p>
+          </div>
+          <div className="service-frame">
+            <div className="kicker">Servicios Medicos</div>
+            <h2 className="h1">Colorrectal</h2>
+            <p className="p">• Cirugía colorrectal mínimamente invasiva</p>
+          </div>
+          <div className="service-frame">
+            <div className="kicker">Servicios Medicos</div>
+            <h2 className="h1">Ginecológica</h2>
+            <p className="p">• Cirugía ginecológica oncológica</p>
           </div>
         </div>
       </section>
@@ -72,15 +102,15 @@ export default function Page(){
       {/* CONTACT */}
       <section id="contact" className="section">
         <div className="image-wrap">
-          <img src="/images/woman.svg" alt="Contact" />
+          <img src="/images/Nay5.jpeg" alt="Contact" />
         </div>
         <div className="content">
           <div className="content-inner">
             <div className="kicker">Contacto</div>
-            <h2 className="h1">Escribeme</h2>
+            <h2 className="text">Escribeme</h2>
             <p className="p">
-              Email: ardilla@example.com<br/>
-              Phone: +1 (555) 555-5555
+              Correo: nallelyzytandehui@gmail.com<br/>
+              Teléfono: +52 221 265 9760
             </p>
           </div>
         </div>
